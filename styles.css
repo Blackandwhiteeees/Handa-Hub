@@ -88,11 +88,6 @@ body{
   transition: background 0.2s ease;
 }
 
-/*.main-nav.is-open {
-  display: flex !important;
-  flex-direction: column;
-}*/
-
 .main-nav{
   display:flex;
   gap:.75rem;
@@ -159,11 +154,8 @@ body{
 
 .slideshow {
   position: relative;
-  width: 100vmax;
-  left: 50%;
-  right: 50%;
-  margin-left: -50vw;
-  margin-right: -50vw;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
   overflow: hidden;
   height: 500px;
 }
@@ -491,6 +483,10 @@ a:hover{
 
   .main-nav .cta {
     margin-top: 0.5rem;
+  }
+
+  .main-nav.is-open {
+    display: flex;
   }
   
   /*.main-nav{
